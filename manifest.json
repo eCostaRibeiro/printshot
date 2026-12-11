@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "PrintShot 1280x768",
+  "version": "1.1.0",
+  "description": "Captura abas em 1280x768 com data e metadados; salva PNG e JSON nos Downloads.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Capturar aba ativa em 1280x768",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      }
+    }
+  }
+}
